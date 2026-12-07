@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150">
+  <style>
+    .n{font:700 44px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328;letter-spacing:-0.5px}
+    .t{font:400 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+  </style>
+  <rect x="0" y="34" width="6" height="82" rx="3" fill="#0969da"/>
+  <text x="28" y="78" class="n">Pranav Ramanathan</text>
+  <text x="30" y="112" class="t">agents · harnesses · research</text>
+</svg>

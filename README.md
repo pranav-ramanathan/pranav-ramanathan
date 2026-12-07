@@ -1,65 +1,51 @@
-# Pranav Ramanathan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Pranav Ramanathan" src="assets/header-light.svg">
+</picture>
 
-**Mathematics Undergraduate | AI Researcher | Aspiring Computer Scientist**
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=4493F8&width=520&lines=I+build+agents+that+improve+themselves.;Agent+harnesses+%C2%B7+autonomous+agents;Co-founder+%40+Humanaize;ICML+2026+AI4Math+%C2%B7+Frontiers+in+AI)](https://pranavramanathan.me)
 
-I'm a final-year Mathematics student at Queen Mary University of London, passionate about using AI to solve challenging mathematical problems. My research centers on the intersection of machine learning, reinforcement learning, and combinatorial optimization—specifically exploring when and why different AI techniques succeed or fail.
+- 🛠️ Co-founder at **Humanaize**: agent harnesses, autonomous coding agents, voice and chat agents for companies
+- 🧪 Previously ML SDE Intern at **Amazon** (RBKS AI Innovation Lab), building on-call and remediation agents
+- 📄 Research: classical vs. learning-based methods on hard combinatorial problems. [Frontiers in AI (2026)](https://doi.org/10.3389/frai.2026.1799444) · [ICML 2026 AI4Math](https://icml.cc/virtual/2026/82439)
+- 🎓 MSc Machine Learning at UCL · BSc Mathematics (First), Queen Mary University of London
 
-## 🔬 Current Research
+### Projects
 
-**STRIDE Undergraduate Research Programme** | Queen Mary University of London  
-*June 2025 - August 2025*
+- [**PaperWeave**](https://github.com/pranav-ramanathan/PaperWeave): collaborative LaTeX writing workspace for small research teams
+- **No-Three-in-Line**: [integer programming](https://github.com/pranav-ramanathan/N3L_gurobi), [transformers](https://github.com/pranav-ramanathan/N3L_PatternBoost) and [PPO](https://github.com/pranav-ramanathan/N3L_RL), the code behind the papers
+- [**HP-CSP**](https://github.com/pranav-ramanathan/HP-CSP): HP protein folding on 2D/3D lattices with OR-Tools CP-SAT
 
-Selected as one of 12 students from hundreds of applicants to work on the century-old **No-Three-in-Line problem**. My research compares modern AI approaches against classical optimization:
+### Recently pushed
 
-- Built transformer models (PatternBoost methodology) to learn patterns from solution datasets
-- Developed reinforcement learning agents using PPO in custom Gymnasium environments
-- Managed large-scale HPC experiments on Apocrita cluster
-- Research paper in preparation for ICML 2026 submission
+<!-- recent-repos:start -->
+- [**PaperWeave**](https://github.com/pranav-ramanathan/PaperWeave) <sub>· updated 2026-12-07</sub>
+- [**Thesis-To-Paper**](https://github.com/pranav-ramanathan/Thesis-To-Paper) <sub>· updated 2026-11-05</sub>
+- [**HarnessFromScratch**](https://github.com/pranav-ramanathan/HarnessFromScratch) <sub>· updated 2026-11-02</sub>
+- [**N3L_RL**](https://github.com/pranav-ramanathan/N3L_RL) <sub>· updated 2026-08-05</sub>
+- [**N3L_gurobi**](https://github.com/pranav-ramanathan/N3L_gurobi) <sub>· updated 2026-08-05</sub>
+<!-- recent-repos:end -->
 
-This work represents my core intellectual thread: **learning at the boundary of failure** through systematic experimentation to understand when AI methods succeed versus when classical approaches remain superior.
+### Stack
 
-## 💼 Professional Experience
+Python · PyTorch · MLX · LangGraph · Claude Code · Codex · AWS · Docker
 
-**AI Engineer Intern** | TinyMagiq *(Part-time during studies, June 2024 - June 2025)*
-- Built advanced multi-document AI system supporting 30+ concurrent documents
-- Optimized query processing from 30 seconds to 0.5 seconds
-- Reduced inference costs by 95% through strategic model migration (GPT-4o → Llama 3.3-70B)
-- Implemented multiple RAG techniques including semantic chunking and Graph RAG
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pranav-ramanathan&theme=github_dark">
+    <img alt="GitHub stats" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pranav-ramanathan&theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pranav-ramanathan&theme=github_dark">
+    <img alt="Most-committed languages" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pranav-ramanathan&theme=github">
+  </picture>
+</p>
 
-**Co-Founder** | Humanaize *(February 2024 - Present)*
-- Developing voice concierge platform for e-commerce
-- Managing AWS deployment and CI/CD pipelines
-- Actively pitching to e-commerce companies
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav-ramanathan/pranav-ramanathan/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranav-ramanathan/pranav-ramanathan/output/snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/pranav-ramanathan/pranav-ramanathan/output/snake.svg">
+</picture>
 
-**Software Engineer Intern** | Deep Data Mart *(May 2024 - September 2024)*
-- Developed migration system for enterprise mainframe to Google Cloud Platform
-- Reduced transfer times by 50% using parallel processing
-- Designed robust error recovery for high-stakes enterprise migration
-
-## 🎓 Education
-
-**BSc Mathematics** | Queen Mary University of London *(Graduating June 2026)*  
-
-
-## 🎯 Research Interests
-
-I'm particularly interested in:
-- Using AI to tackle mathematical problems
-- Reinforcement learning and its limitations
-- Scientific machine learning (Neural ODEs, PINNs)
-
-## 📫 Connect With Me
-
-- 📧 Email: pranav.ramanathan@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/pranav-ramanathan](https://www.linkedin.com/in/pranav-ramanathan)
-- 🔗 GitHub: You're already here!
-
----
-
-I'm actively applying to Master's programs in Computer Science with a focus on AI. I'm particularly interested in research positions that explore the boundaries between classical optimization and modern learning-based approaches. Feel free to reach out for collaborations, discussions about AI research, or opportunities!
-
-<!--
-**Currently working on:** STRIDE research (No-Three-in-Line problem), Humanaize platform development, Graduate school applications  
-**Currently learning:** Universal Differential Equations, Advanced RL techniques, Production ML systems  
-**Looking to collaborate on:** AI research projects, Mathematical optimization problems, Research paper submissions
--->
+<sub>[pranavramanathan.me](https://pranavramanathan.me) · [LinkedIn](https://www.linkedin.com/in/pranav-ramanathan) · pranav.ramanathan@gmail.com</sub>
