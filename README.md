@@ -20,11 +20,11 @@
 ### Recently pushed
 
 <!-- recent-repos:start -->
-- [**PaperWeave**](https://github.com/pranav-ramanathan/PaperWeave) <sub>· updated 2026-12-13</sub>
-- [**Thesis-To-Paper**](https://github.com/pranav-ramanathan/Thesis-To-Paper) <sub>· updated 2026-11-05</sub>
+- [**PaperWeave**](https://github.com/pranav-ramanathan/PaperWeave) <sub>· updated 2026-12-15</sub>
 - [**HarnessFromScratch**](https://github.com/pranav-ramanathan/HarnessFromScratch) <sub>· updated 2026-11-02</sub>
 - [**N3L_RL**](https://github.com/pranav-ramanathan/N3L_RL) <sub>· updated 2026-08-05</sub>
 - [**N3L_gurobi**](https://github.com/pranav-ramanathan/N3L_gurobi) <sub>· updated 2026-08-05</sub>
+- [**No3LM**](https://github.com/pranav-ramanathan/No3LM) <sub>· updated 2026-06-28</sub>
 <!-- recent-repos:end -->
 
 ### Stack
